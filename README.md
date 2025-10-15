@@ -1,4 +1,4 @@
-	<!DOCTYPE html>
+[88.html](https://github.com/user-attachments/files/22924424/88.html)
 	<html lang="kk">
 	<head>
 	  <meta charset="UTF-8">
